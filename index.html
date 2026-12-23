@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some Eyes Are Impossible to Forget</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #050505;
+            color: #eee;
+            font-family: Georgia, serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px 18px;
+        }
+
+        .heading {
+            font-size: 12px;
+            letter-spacing: 5px;
+            color: #999;
+            margin-bottom: 35px;
+            text-transform: uppercase;
+        }
+
+        video {
+            width: 100%;
+            max-width: 950px;
+            border-radius: 3px;
+            box-shadow: 0 0 50px rgba(255,255,255,0.06);
+        }
+
+        .ending {
+            font-size: clamp(22px, 4vw, 36px);
+            font-style: italic;
+            margin-top: 40px;
+            color: #e5d8c5;
+        }
+
+        .footer {
+            margin-top: 65px;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            letter-spacing: 3px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heading">A little piece of a memory</div>
+
+    <video controls playsinline preload="metadata">
+        <source src="output/zinat_ascii_web.mp4" type="video/mp4">
+        Your browser does not support video playback.
+    </video>
+
+</body>
+</html>
